@@ -428,6 +428,3 @@ This MCP server utilizes several publicly available healthcare APIs:
 - [ClinicalTrials.gov API](https://clinicaltrials.gov/data-api/about-api)
 - [NLM Clinical Table Search Service for ICD-10-CM](https://clinicaltables.nlm.nih.gov/apidoc/icd10cm/v3/doc.html)
 
-## License
-
-MIT License
